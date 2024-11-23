@@ -38,4 +38,4 @@ wrangler kv namespace create LIMITS
 
 After creating each namespace, replace the `ID` in your new `wrangler.toml` file with the newly generated `ID` after running each command. If you plan to change the namespace names, make sure to update the code accordingly.
 
-Then, follow the Deployment guide.
+Then, follow the [Deployment guide](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%9A%80-Deployment).
