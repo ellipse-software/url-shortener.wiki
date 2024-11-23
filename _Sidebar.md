@@ -1,4 +1,4 @@
-[🪴 Home](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%A7%AA-Installation)
+[🪴 Home](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%AA%B4-Home)
 
 # ⭐ Get Started
 
