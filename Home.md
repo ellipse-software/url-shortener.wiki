@@ -5,6 +5,9 @@ standard.
 
 **🚧 DEMO:** [url.ellipse.software](https://url.ellipse.software)
 
+## Get started
+Get started by using one of the links below, or use the sidebar for quick navigation.
+
 - [🧪 Installation](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%A7%AA-Installation)
 - [🚀 Deployment](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%9A%80-Deployment)
 - [🤖 Discord Webhook Integration](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%A4%96-Discord-Webhook-Integration)
