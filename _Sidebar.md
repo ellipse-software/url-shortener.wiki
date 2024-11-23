@@ -1,4 +1,4 @@
-[🧪 Installation](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%A7%AA-Installation)
+## [🧪 Installation](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%A7%AA-Installation)
 
 [🚀 Deployment](https://github.com/ellipse-software/url-shortener/wiki/%F0%9F%9A%80-Deployment)
 
