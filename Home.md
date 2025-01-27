@@ -1,4 +1,4 @@
-![Banner](https://storage.ellipse.software/url.png?a=b)
+![Banner](https://content.ellipse.software/url.png?a=b)
 
 A url shortener that respects your privacy and deployed on your own infrastructure. Built on Cloudflare KV and Workers. Serverlessly deployed. Privacy as
 standard.
