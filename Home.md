@@ -3,7 +3,7 @@
 A url shortener that respects your privacy and deployed on your own infrastructure. Built on Cloudflare KV and Workers. Serverlessly deployed. Privacy as
 standard.
 
-**🚧 DEMO:** [url.ellipse.software](https://url.ellipse.software)
+**🚧 DEMO:** [u.els.re](https://u.els.re)
 
 ## Get started
 Get started by using one of the links below, or use the sidebar for quick navigation.
